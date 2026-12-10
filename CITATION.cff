@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "launch-replay"
-abstract: "Turn raw launch transactions into a step-by-step visual execution replay."
+abstract: "Static browser tool that wraps replay-query lines (cluster, window, minBytes) in a SHA-256 hashed JSON envelope with a fixed maxSupportedTransactionVersion 1 field and a 4,096-byte Solana v1 meter. It replays no transactions and calls no RPC node."
 repository-code: "https://github.com/nirholas/launch-replay"
-url: "https://three.ws"
+url: "https://nirholas.github.io/launch-replay/"
 authors:
   - name: three.ws
     website: "https://three.ws"

@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Turn raw launch transactions into a step-by-step visual execution replay.
+Wrap `key=value` replay query lines in a hashed JSON envelope with a constant `maxSupportedTransactionVersion: 1` field and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not fetch or replay transactions.
 
 ## User flow
 

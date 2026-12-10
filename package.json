@@ -1,6 +1,28 @@
 {
   "name": "launch-replay",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps replay-query lines (cluster, window, minBytes) in a SHA-256 hashed JSON envelope with a fixed maxSupportedTransactionVersion 1 field and a 4,096-byte Solana v1 meter. It replays no transactions and calls no RPC node.",
+  "keywords": [
+    "solana",
+    "solana-transactions",
+    "transaction-v1",
+    "rpc",
+    "sha256",
+    "web-crypto",
+    "wallet-standard",
+    "static-site",
+    "browser-tool",
+    "json"
+  ],
+  "homepage": "https://nirholas.github.io/launch-replay/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/launch-replay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/launch-replay/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
